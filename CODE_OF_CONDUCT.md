@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/OsVLfzLJN89sQbMef">
+  <a href="https://share.google/t2cwx5zMNT1JhoQPT">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=C084FC" alt="Open the Guide" />
   </a>
 </div>
@@ -191,7 +191,7 @@ Commit version.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/OsVLfzLJN89sQbMef">
+  <a href="https://share.google/t2cwx5zMNT1JhoQPT">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=C084FC" alt="Start the Guide" />
   </a>
 </div>
@@ -312,7 +312,7 @@ Yes — library.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/OsVLfzLJN89sQbMef">
+  <a href="https://share.google/t2cwx5zMNT1JhoQPT">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=C084FC" alt="Open the Guide" />
   </a>
 </div>
